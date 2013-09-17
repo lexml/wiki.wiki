@@ -38,10 +38,3 @@ _Workaround_ necessário devido a um _bug_ no _maven-release-plugin_ para Git (h
 `
 export LANG=en_US
 `
-
-# Réplica de todos os projetos do lexml
-
-`
- #!/bin/bash
-wget -q -O - 'https://api.github.com/users/lexml/repos'  | jq -r  ".[].clone_url" | sed -e 's#\(.*/\(.*\)\.git\)# if [ -d \2 ]; then cd \2 ; git pull ; cd .. ; else git clone \1 \2; fi #g' | bash
-`
