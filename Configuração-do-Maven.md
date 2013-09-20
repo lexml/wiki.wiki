@@ -25,3 +25,7 @@ _Workaround_ necessário devido a um _bug_ no _maven-release-plugin_ para Git (h
 `
 export LANG=en_US
 `
+
+### Antes de fazer deploy
+
+Por algum motivo, durante o `mvn release:prepare`, depois de digitar a senha do Git, o build trava. Uma solução alternativa é executar, antes do `release`, um `git push`.
