@@ -1,5 +1,3 @@
-# Configurações do Maven
-
 ## Acesso de um proxy socks:
 `
 export MAVEN_OPTS="-DsocksProxyHost=localhost -DsocksProxyPort=9090"
