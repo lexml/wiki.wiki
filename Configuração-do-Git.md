@@ -1,5 +1,3 @@
-Esta página contém informações gerais pertinentes a todos os projetos Lexml disponibilizados no Github.
-
 1. Baixar o Git: http://git-scm.com/
 2. Para que o Terminal não exija a senha sempre que um comando `git` for executado:
 `
