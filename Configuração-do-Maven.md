@@ -20,6 +20,8 @@ Adicionar _OAuth access token_ criado em `USER/.m2/settings.xml`:
       </servers>
 ```
 
+Referências: https://malalanayake.wordpress.com/2014/03/10/create-simple-maven-repository-on-github/
+
 ### Acesso de um proxy socks:
 
 _Workaround_ necessário devido a um _bug_ no _maven-release-plugin_ para Git (http://www.shredzone.de/cilla/page/373/maven-release-plugin-and-git-fix.html):
