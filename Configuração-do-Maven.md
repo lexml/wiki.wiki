@@ -10,13 +10,15 @@ export MAVEN_OPTS="-DsocksProxyHost=localhost -DsocksProxyPort=9090"
 Entrar no seu profile do Github (https://github.com/settings/profile), clicar em _Applications_, e, em _Personal Access Tokens_, clicar em _Create new token_;
 Adicionar _OAuth access token_ criado em `USER/.m2/settings.xml`:
 
-`      <servers>
+```(xml)
+      <servers>
         <server>
           <id>github</id>
+          <username>YOUR_GITHUB_USER_NAME</username>
           <password>OAUTH_ACCESS_TOKEN</password>
         </server>
       </servers>
-`
+```
 
 ### Acesso de um proxy socks:
 
